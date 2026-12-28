@@ -2,7 +2,9 @@
 
 **Embedded systems engineering student** · STM32/ESP32 firmware · FPGA/VHDL · edge AI & computer vision
 
-I build systems that run close to the hardware — from low-level C firmware to RTL pipelines and quantized vision models on microcontrollers. I'm currently looking for an internship where I can ship real embedded / edge-AI systems.
+I build systems that run close to the hardware — from low-level C firmware to RTL pipelines and quantized vision models on microcontrollers.
+
+I'm currently looking for an internship where I can ship real embedded / edge-AI systems.
 
 ## Toolbox
 
