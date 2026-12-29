@@ -1,4 +1,4 @@
-# Farah B
+# Farah Boukadi
 
 **Embedded systems engineering student** · STM32/ESP32 firmware · FPGA/VHDL · edge AI & computer vision
 
